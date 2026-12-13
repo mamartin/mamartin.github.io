@@ -1,5 +1,5 @@
 {
-  "stazeno": "2026-12-12T20:32:28.112Z",
+  "stazeno": "2026-12-13T19:48:18.822Z",
   "zdroje": [
     {
       "id": "openai",
@@ -7,7 +7,7 @@
       "typ": "lab",
       "url": "https://openai.com/news/rss.xml",
       "ok": true,
-      "pocet": 9
+      "pocet": 6
     },
     {
       "id": "anthropic",
@@ -32,7 +32,7 @@
       "typ": "lab",
       "url": "https://blog.google/technology/ai/rss/",
       "ok": true,
-      "pocet": 6
+      "pocet": 5
     },
     {
       "id": "huggingface",
@@ -40,7 +40,7 @@
       "typ": "lab",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "pocet": 11
+      "pocet": 8
     },
     {
       "id": "verge",
@@ -72,7 +72,7 @@
       "typ": "data",
       "url": "https://news.ycombinator.com",
       "ok": true,
-      "pocet": 15
+      "pocet": 9
     },
     {
       "id": "hf-modely",
@@ -92,6 +92,48 @@
     }
   ],
   "clanky": [
+    {
+      "zdroj": "techcrunch",
+      "nazev": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "datum": "2026-12-13T19:33:17.000Z",
+      "popis": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "zdroj": "techcrunch",
+      "nazev": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "datum": "2026-12-13T16:00:00.000Z",
+      "popis": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    },
+    {
+      "zdroj": "techcrunch",
+      "nazev": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "datum": "2026-12-13T15:00:00.000Z",
+      "popis": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    },
+    {
+      "zdroj": "willison",
+      "nazev": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "datum": "2026-12-12T23:54:53.000Z",
+      "popis": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with…"
+    },
+    {
+      "zdroj": "willison",
+      "nazev": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "datum": "2026-12-12T23:35:39.000Z",
+      "popis": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…"
+    },
+    {
+      "zdroj": "techcrunch",
+      "nazev": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "datum": "2026-12-12T20:50:56.000Z",
+      "popis": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+    },
     {
       "zdroj": "verge",
       "nazev": "Researchers derailed AI cyberattacks with video games",
@@ -254,13 +296,6 @@
       "popis": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
     },
     {
-      "zdroj": "techcrunch",
-      "nazev": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "datum": "2026-12-11T00:55:42.000Z",
-      "popis": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
-    },
-    {
       "zdroj": "openai",
       "nazev": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
@@ -303,32 +338,11 @@
       "popis": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]"
     },
     {
-      "zdroj": "techcrunch",
-      "nazev": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "datum": "2026-12-10T21:20:03.000Z",
-      "popis": "The embattled Nvidia CEO testified in Congress for the third time this month."
-    },
-    {
-      "zdroj": "techcrunch",
-      "nazev": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "datum": "2026-12-10T21:14:59.000Z",
-      "popis": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
-    },
-    {
       "zdroj": "huggingface",
       "nazev": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "datum": "2026-12-10T19:15:09.000Z",
       "popis": ""
-    },
-    {
-      "zdroj": "techcrunch",
-      "nazev": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "datum": "2026-12-10T18:49:39.000Z",
-      "popis": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
     },
     {
       "zdroj": "deepmind",
@@ -471,195 +485,84 @@
       "popis": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with…"
     },
     {
-      "zdroj": "willison",
-      "nazev": "datasette-llama-server 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "datum": "2026-12-09T22:49:53.000Z",
-      "popis": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette…"
-    },
-    {
       "zdroj": "google",
       "nazev": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "datum": "2026-12-09T22:30:00.000Z",
       "popis": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
-    },
-    {
-      "zdroj": "huggingface",
-      "nazev": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "datum": "2026-12-09T19:14:53.000Z",
-      "popis": ""
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "datum": "2026-12-09T18:00:00.000Z",
-      "popis": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
-    },
-    {
-      "zdroj": "huggingface",
-      "nazev": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "datum": "2026-12-09T17:04:49.000Z",
-      "popis": ""
-    },
-    {
-      "zdroj": "google",
-      "nazev": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "datum": "2026-12-09T17:00:00.000Z",
-      "popis": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "datum": "2026-12-09T16:00:00.000Z",
-      "popis": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "datum": "2026-12-09T09:00:00.000Z",
-      "popis": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
-    },
-    {
-      "zdroj": "willison",
-      "nazev": "datasette 1.0a48",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "datum": "2026-12-09T05:52:48.000Z",
-      "popis": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now…"
-    },
-    {
-      "zdroj": "huggingface",
-      "nazev": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "datum": "2026-12-09T00:00:00.000Z",
-      "popis": ""
     }
   ],
   "hn": [
     {
-      "nazev": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "diskuse": "https://news.ycombinator.com/item?id=50852005",
-      "body": 2068,
-      "komentare": 999,
-      "datum": "2026-12-11T12:28:05Z"
+      "nazev": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "diskuse": "https://news.ycombinator.com/item?id=50869544",
+      "body": 202,
+      "komentare": 163,
+      "datum": "2026-12-12T21:00:02Z"
     },
     {
-      "nazev": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "diskuse": "https://news.ycombinator.com/item?id=50857431",
-      "body": 1705,
-      "komentare": 953,
-      "datum": "2026-12-11T18:57:48Z"
-    },
-    {
-      "nazev": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "diskuse": "https://news.ycombinator.com/item?id=50850418",
-      "body": 976,
-      "komentare": 185,
-      "datum": "2026-12-11T08:57:01Z"
-    },
-    {
-      "nazev": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "diskuse": "https://news.ycombinator.com/item?id=50863065",
-      "body": 618,
-      "komentare": 178,
-      "datum": "2026-12-12T06:09:21Z"
-    },
-    {
-      "nazev": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "diskuse": "https://news.ycombinator.com/item?id=50855390",
-      "body": 499,
-      "komentare": 352,
-      "datum": "2026-12-11T16:36:22Z"
-    },
-    {
-      "nazev": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "diskuse": "https://news.ycombinator.com/item?id=50859326",
-      "body": 486,
-      "komentare": 220,
-      "datum": "2026-12-11T21:12:51Z"
-    },
-    {
-      "nazev": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "diskuse": "https://news.ycombinator.com/item?id=50854831",
-      "body": 342,
-      "komentare": 139,
-      "datum": "2026-12-11T15:57:15Z"
-    },
-    {
-      "nazev": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "diskuse": "https://news.ycombinator.com/item?id=50855968",
-      "body": 222,
-      "komentare": 42,
-      "datum": "2026-12-11T17:12:56Z"
-    },
-    {
-      "nazev": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "diskuse": "https://news.ycombinator.com/item?id=50850547",
-      "body": 125,
-      "komentare": 110,
-      "datum": "2026-12-11T09:13:04Z"
-    },
-    {
-      "nazev": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "url": "https://eraofai.org/",
-      "diskuse": "https://news.ycombinator.com/item?id=50861666",
-      "body": 94,
-      "komentare": 38,
-      "datum": "2026-12-12T01:34:36Z"
-    },
-    {
-      "nazev": "AI is about to bestow income inequality we've never seen before",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "diskuse": "https://news.ycombinator.com/item?id=50860283",
-      "body": 66,
-      "komentare": 39,
-      "datum": "2026-12-11T22:36:40Z"
+      "nazev": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "diskuse": "https://news.ycombinator.com/item?id=50869920",
+      "body": 121,
+      "komentare": 86,
+      "datum": "2026-12-12T21:35:37Z"
     },
     {
       "nazev": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
       "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
       "diskuse": "https://news.ycombinator.com/item?id=50868206",
-      "body": 49,
-      "komentare": 32,
+      "body": 70,
+      "komentare": 56,
       "datum": "2026-12-12T18:43:23Z"
     },
     {
-      "nazev": "'This is torture': MS residents describe toll of living near xAI data center",
-      "url": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
-      "diskuse": "https://news.ycombinator.com/item?id=50860563",
-      "body": 40,
-      "komentare": 12,
-      "datum": "2026-12-11T23:08:38Z"
+      "nazev": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "diskuse": "https://news.ycombinator.com/item?id=50869666",
+      "body": 68,
+      "komentare": 72,
+      "datum": "2026-12-12T21:12:15Z"
     },
     {
-      "nazev": "Google raises Gemini 4 prices by 25%",
-      "url": "https://aistudio.google.com/docs/changelog",
-      "diskuse": "https://news.ycombinator.com/item?id=50858149",
-      "body": 38,
-      "komentare": 8,
-      "datum": "2026-12-11T19:42:24Z"
+      "nazev": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "diskuse": "https://news.ycombinator.com/item?id=50869673",
+      "body": 57,
+      "komentare": 21,
+      "datum": "2026-12-12T21:12:56Z"
+    },
+    {
+      "nazev": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "diskuse": "https://news.ycombinator.com/item?id=50879862",
+      "body": 52,
+      "komentare": 50,
+      "datum": "2026-12-13T19:06:06Z"
+    },
+    {
+      "nazev": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "diskuse": "https://news.ycombinator.com/item?id=50879674",
+      "body": 46,
+      "komentare": 21,
+      "datum": "2026-12-13T18:47:49Z"
+    },
+    {
+      "nazev": "Ask HN: Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "diskuse": "https://news.ycombinator.com/item?id=50876719",
+      "body": 36,
+      "komentare": 60,
+      "datum": "2026-12-13T14:22:07Z"
     },
     {
       "nazev": "One-shot fifteen minute game creation as an AI benchmark",
       "url": "https://news.ycombinator.com/item?id=50864361",
       "diskuse": "https://news.ycombinator.com/item?id=50864361",
-      "body": 33,
-      "komentare": 20,
+      "body": 36,
+      "komentare": 23,
       "datum": "2026-12-12T10:19:00Z"
     }
   ],
@@ -669,9 +572,9 @@
       "autor": "Qwen",
       "nazev": "Qwen4-35B-A3B",
       "uloha": "image-text-to-text",
-      "lajky": 8845,
-      "stazeni": 269386,
-      "trend": 2478,
+      "lajky": 9195,
+      "stazeni": 290818,
+      "trend": 2208,
       "vytvoreno": "2026-12-03T02:45:46.000Z",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
@@ -680,9 +583,9 @@
       "autor": "ISTA-DASLab",
       "nazev": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "uloha": "image-text-to-text",
-      "lajky": 1909,
-      "stazeni": 3618347,
-      "trend": 1338,
+      "lajky": 2031,
+      "stazeni": 4099129,
+      "trend": 1121,
       "vytvoreno": "2026-12-05T18:27:15.000Z",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
     },
@@ -691,9 +594,9 @@
       "autor": "unsloth",
       "nazev": "Qwen4-35B-A3B-GGUF",
       "uloha": "image-text-to-text",
-      "lajky": 3554,
-      "stazeni": 26277564,
-      "trend": 1193,
+      "lajky": 3705,
+      "stazeni": 28462711,
+      "trend": 1064,
       "vytvoreno": "2026-12-03T04:11:31.000Z",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
@@ -702,9 +605,9 @@
       "autor": "AtomicChat",
       "nazev": "Qwen4-35B-A3B-Uncensored-GGUF",
       "uloha": "image-text-to-text",
-      "lajky": 3219,
-      "stazeni": 8804525,
-      "trend": 1109.5,
+      "lajky": 3414,
+      "stazeni": 10046735,
+      "trend": 1010.0999999999999,
       "vytvoreno": "2026-12-04T06:23:33.000Z",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
@@ -713,9 +616,9 @@
       "autor": "ideogram-ai",
       "nazev": "Ideogram-4.6-dev",
       "uloha": "image-to-image",
-      "lajky": 892,
-      "stazeni": 5285,
-      "trend": 684,
+      "lajky": 981,
+      "stazeni": 6432,
+      "trend": 748,
       "vytvoreno": "2026-12-01T19:10:20.000Z",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
     },
@@ -724,77 +627,77 @@
       "autor": "CohereLabs",
       "nazev": "cohere-transcribe-2.0",
       "uloha": "automatic-speech-recognition",
-      "lajky": 902,
-      "stazeni": 23495,
-      "trend": 607,
+      "lajky": 938,
+      "stazeni": 26424,
+      "trend": 637,
       "vytvoreno": "2026-12-04T16:26:20.000Z",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
-    },
-    {
-      "id": "baidu/Unlimited-SVG",
-      "autor": "baidu",
-      "nazev": "Unlimited-SVG",
-      "uloha": "image-text-to-text",
-      "lajky": 3187,
-      "stazeni": 38963,
-      "trend": 529,
-      "vytvoreno": "2026-11-25T03:40:42.000Z",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
       "id": "Nanbeige/Nanbeige4.3-3B",
       "autor": "Nanbeige",
       "nazev": "Nanbeige4.3-3B",
       "uloha": "text-generation",
-      "lajky": 1188,
-      "stazeni": 8899,
-      "trend": 519,
+      "lajky": 1288,
+      "stazeni": 10420,
+      "trend": 570,
       "vytvoreno": "2026-12-08T01:40:01.000Z",
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
-    },
-    {
-      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "autor": "ideogram-ai",
-      "nazev": "Ideogram-4.6-dev-Comfy",
-      "uloha": "image-to-image",
-      "lajky": 704,
-      "stazeni": 226219,
-      "trend": 431,
-      "vytvoreno": "2026-12-07T17:02:52.000Z",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "autor": "ACE-Music",
       "nazev": "ACE-Music-V1-Flash",
       "uloha": "text-to-audio",
-      "lajky": 400,
-      "stazeni": 1251,
-      "trend": 351,
+      "lajky": 549,
+      "stazeni": 3428,
+      "trend": 488,
       "vytvoreno": "2026-12-11T04:24:00.000Z",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
     },
     {
-      "id": "Amazon-FMR/Ergo",
-      "autor": "Amazon-FMR",
-      "nazev": "Ergo",
-      "uloha": "text-generation",
-      "lajky": 3075,
-      "stazeni": 48112,
-      "trend": 332,
-      "vytvoreno": "2026-11-23T19:59:25.000Z",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "autor": "ideogram-ai",
+      "nazev": "Ideogram-4.6-dev-Comfy",
+      "uloha": "image-to-image",
+      "lajky": 790,
+      "stazeni": 267159,
+      "trend": 477,
+      "vytvoreno": "2026-12-07T17:02:52.000Z",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "autor": "baidu",
+      "nazev": "Unlimited-SVG",
+      "uloha": "image-text-to-text",
+      "lajky": 3224,
+      "stazeni": 40463,
+      "trend": 442,
+      "vytvoreno": "2026-11-25T03:40:42.000Z",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
       "id": "GensPI/Vidu-S3",
       "autor": "GensPI",
       "nazev": "Vidu-S3",
       "uloha": "image-to-video",
-      "lajky": 605,
+      "lajky": 638,
       "stazeni": 0,
-      "trend": 328,
+      "trend": 353,
       "vytvoreno": "2026-12-02T06:08:10.000Z",
       "url": "https://huggingface.co/GensPI/Vidu-S3"
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B",
+      "autor": "ukisai",
+      "nazev": "Swift-Qwen4-35B-A3B",
+      "uloha": "image-text-to-text",
+      "lajky": 381,
+      "stazeni": 2184,
+      "trend": 353,
+      "vytvoreno": "2026-12-07T18:55:29.000Z",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
     }
   ],
   "vyzkum": [
@@ -802,15 +705,23 @@
       "nazev": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
       "url": "https://huggingface.co/papers/2612.17181",
       "arxiv": "https://arxiv.org/abs/2612.17181",
-      "hlasy": 128,
+      "hlasy": 135,
       "datum": "2026-12-10T00:00:00.000Z",
       "souhrn": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified…"
+    },
+    {
+      "nazev": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "url": "https://huggingface.co/papers/2612.17172",
+      "arxiv": "https://arxiv.org/abs/2612.17172",
+      "hlasy": 96,
+      "datum": "2026-12-10T00:00:00.000Z",
+      "souhrn": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the…"
     },
     {
       "nazev": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
       "url": "https://huggingface.co/papers/2612.14777",
       "arxiv": "https://arxiv.org/abs/2612.14777",
-      "hlasy": 93,
+      "hlasy": 95,
       "datum": "2026-12-09T00:00:00.000Z",
       "souhrn": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for…"
     },
@@ -818,7 +729,7 @@
       "nazev": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
       "url": "https://huggingface.co/papers/2612.17246",
       "arxiv": "https://arxiv.org/abs/2612.17246",
-      "hlasy": 86,
+      "hlasy": 90,
       "datum": "2026-12-10T00:00:00.000Z",
       "souhrn": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to…"
     },
@@ -826,23 +737,15 @@
       "nazev": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
       "url": "https://huggingface.co/papers/2612.15631",
       "arxiv": "https://arxiv.org/abs/2612.15631",
-      "hlasy": 56,
+      "hlasy": 69,
       "datum": "2026-12-09T00:00:00.000Z",
       "souhrn": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its…"
-    },
-    {
-      "nazev": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "url": "https://huggingface.co/papers/2612.17172",
-      "arxiv": "https://arxiv.org/abs/2612.17172",
-      "hlasy": 52,
-      "datum": "2026-12-10T00:00:00.000Z",
-      "souhrn": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the…"
     },
     {
       "nazev": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
       "url": "https://huggingface.co/papers/2612.15464",
       "arxiv": "https://arxiv.org/abs/2612.15464",
-      "hlasy": 42,
+      "hlasy": 45,
       "datum": "2026-12-09T00:00:00.000Z",
       "souhrn": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find…"
     },
@@ -850,31 +753,31 @@
       "nazev": "StruC: Structured SVG Generation via Contour Latent Flow",
       "url": "https://huggingface.co/papers/2612.15910",
       "arxiv": "https://arxiv.org/abs/2612.15910",
-      "hlasy": 40,
+      "hlasy": 43,
       "datum": "2026-12-09T00:00:00.000Z",
       "souhrn": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour…"
-    },
-    {
-      "nazev": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-      "url": "https://huggingface.co/papers/2612.16918",
-      "arxiv": "https://arxiv.org/abs/2612.16918",
-      "hlasy": 36,
-      "datum": "2026-12-10T00:00:00.000Z",
-      "souhrn": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2)…"
     },
     {
       "nazev": "Code as Pixels: Language Model Programs for Better Image Diffusion",
       "url": "https://huggingface.co/papers/2612.17346",
       "arxiv": "https://arxiv.org/abs/2612.17346",
-      "hlasy": 36,
+      "hlasy": 40,
       "datum": "2026-12-10T00:00:00.000Z",
       "souhrn": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We…"
+    },
+    {
+      "nazev": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "url": "https://huggingface.co/papers/2612.16918",
+      "arxiv": "https://arxiv.org/abs/2612.16918",
+      "hlasy": 38,
+      "datum": "2026-12-10T00:00:00.000Z",
+      "souhrn": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2)…"
     },
     {
       "nazev": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
       "url": "https://huggingface.co/papers/2612.15230",
       "arxiv": "https://arxiv.org/abs/2612.15230",
-      "hlasy": 33,
+      "hlasy": 37,
       "datum": "2026-12-09T00:00:00.000Z",
       "souhrn": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult…"
     }
