@@ -1,5 +1,5 @@
 {
-  "stazeno": "2026-12-18T11:04:12.633Z",
+  "stazeno": "2026-12-19T10:33:59.990Z",
   "zdroje": [
     {
       "id": "openai",
@@ -16,7 +16,7 @@
       "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
       "poznamka": "neoficiální feed (Anthropic RSS nemá)",
       "ok": true,
-      "pocet": 4
+      "pocet": 3
     },
     {
       "id": "deepmind",
@@ -24,7 +24,7 @@
       "typ": "lab",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "pocet": 5
+      "pocet": 4
     },
     {
       "id": "google",
@@ -32,7 +32,7 @@
       "typ": "lab",
       "url": "https://blog.google/technology/ai/rss/",
       "ok": true,
-      "pocet": 8
+      "pocet": 9
     },
     {
       "id": "huggingface",
@@ -40,7 +40,7 @@
       "typ": "lab",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "pocet": 11
+      "pocet": 10
     },
     {
       "id": "verge",
@@ -72,7 +72,7 @@
       "typ": "data",
       "url": "https://news.ycombinator.com",
       "ok": true,
-      "pocet": 18
+      "pocet": 16
     },
     {
       "id": "hf-modely",
@@ -93,11 +93,123 @@
   ],
   "clanky": [
     {
+      "zdroj": "techcrunch",
+      "nazev": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "datum": "2026-12-18T23:43:27.000Z",
+      "popis": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    },
+    {
+      "zdroj": "verge",
+      "nazev": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "datum": "2026-12-18T23:04:08.000Z",
+      "popis": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]"
+    },
+    {
+      "zdroj": "verge",
+      "nazev": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "datum": "2026-12-18T22:37:33.000Z",
+      "popis": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]"
+    },
+    {
+      "zdroj": "techcrunch",
+      "nazev": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "datum": "2026-12-18T22:19:44.000Z",
+      "popis": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "zdroj": "willison",
+      "nazev": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "datum": "2026-12-18T21:31:00.000Z",
+      "popis": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.…"
+    },
+    {
+      "zdroj": "techcrunch",
+      "nazev": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "datum": "2026-12-18T20:48:26.000Z",
+      "popis": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+    },
+    {
+      "zdroj": "willison",
+      "nazev": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "datum": "2026-12-18T19:58:31.000Z",
+      "popis": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette"
+    },
+    {
+      "zdroj": "willison",
+      "nazev": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "datum": "2026-12-18T19:54:46.000Z",
+      "popis": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette"
+    },
+    {
+      "zdroj": "willison",
+      "nazev": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "datum": "2026-12-18T17:30:39.000Z",
+      "popis": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that…"
+    },
+    {
+      "zdroj": "techcrunch",
+      "nazev": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "datum": "2026-12-18T16:00:00.000Z",
+      "popis": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    },
+    {
+      "zdroj": "google",
+      "nazev": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "datum": "2026-12-18T16:00:00.000Z",
+      "popis": "Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+    },
+    {
+      "zdroj": "willison",
+      "nazev": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "datum": "2026-12-18T15:33:37.000Z",
+      "popis": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…"
+    },
+    {
+      "zdroj": "verge",
+      "nazev": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "datum": "2026-12-18T13:00:03.000Z",
+      "popis": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]"
+    },
+    {
+      "zdroj": "openai",
+      "nazev": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "datum": "2026-12-18T11:30:00.000Z",
+      "popis": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
       "zdroj": "willison",
       "nazev": "Quoting Hang Xu",
       "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
       "datum": "2026-12-18T08:03:51.000Z",
       "popis": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.…"
+    },
+    {
+      "zdroj": "openai",
+      "nazev": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "datum": "2026-12-18T08:00:00.000Z",
+      "popis": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+      "zdroj": "openai",
+      "nazev": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "datum": "2026-12-18T08:00:00.000Z",
+      "popis": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
     },
     {
       "zdroj": "willison",
@@ -122,10 +234,10 @@
     },
     {
       "zdroj": "techcrunch",
-      "nazev": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "nazev": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "datum": "2026-12-18T01:32:25.000Z",
-      "popis": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+      "popis": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
     },
     {
       "zdroj": "techcrunch",
@@ -142,6 +254,48 @@
       "popis": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow…"
     },
     {
+      "zdroj": "anthropic",
+      "nazev": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "datum": "2026-12-18T00:00:00.000Z",
+      "popis": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+    },
+    {
+      "zdroj": "openai",
+      "nazev": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "datum": "2026-12-18T00:00:00.000Z",
+      "popis": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    },
+    {
+      "zdroj": "openai",
+      "nazev": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "datum": "2026-12-18T00:00:00.000Z",
+      "popis": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    },
+    {
+      "zdroj": "openai",
+      "nazev": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "datum": "2026-12-18T00:00:00.000Z",
+      "popis": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+    },
+    {
+      "zdroj": "openai",
+      "nazev": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "datum": "2026-12-18T00:00:00.000Z",
+      "popis": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+    },
+    {
+      "zdroj": "huggingface",
+      "nazev": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "datum": "2026-12-18T00:00:00.000Z",
+      "popis": ""
+    },
+    {
       "zdroj": "willison",
       "nazev": "UK mountains in the Grand Canyon",
       "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
@@ -153,7 +307,7 @@
       "nazev": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "datum": "2026-12-17T22:16:36.000Z",
-      "popis": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+      "popis": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
     },
     {
       "zdroj": "verge",
@@ -181,21 +335,21 @@
       "nazev": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "datum": "2026-12-17T20:52:29.000Z",
-      "popis": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+      "popis": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
     },
     {
       "zdroj": "techcrunch",
       "nazev": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "datum": "2026-12-17T19:55:41.000Z",
-      "popis": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+      "popis": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
     },
     {
       "zdroj": "techcrunch",
-      "nazev": "Small pipes could be a big business—if Autofac can automate it",
+      "nazev": "Small pipes could be a big business — if Autofac can automate it",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "datum": "2026-12-17T19:30:32.000Z",
-      "popis": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
+      "popis": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]"
     },
     {
       "zdroj": "huggingface",
@@ -213,7 +367,7 @@
     },
     {
       "zdroj": "techcrunch",
-      "nazev": "Mistral takes aim at China’s open AI dominance with two new models",
+      "nazev": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "datum": "2026-12-17T18:29:37.000Z",
       "popis": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
@@ -226,39 +380,11 @@
       "popis": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]"
     },
     {
-      "zdroj": "techcrunch",
-      "nazev": "Lovable now lets you vibe-code native iOS and Android apps",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "datum": "2026-12-17T18:09:35.000Z",
-      "popis": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
-    },
-    {
-      "zdroj": "techcrunch",
-      "nazev": "Meta’s Muse wants to be the voice of your app",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "datum": "2026-12-17T18:00:31.000Z",
-      "popis": "The same model powering Muse's voice interactions is now available to developers."
-    },
-    {
-      "zdroj": "techcrunch",
-      "nazev": "Claude will now let you trigger tasks and write emails by voice",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "datum": "2026-12-17T18:00:08.000Z",
-      "popis": "Claude can also now live translate a conversation with another person"
-    },
-    {
       "zdroj": "huggingface",
       "nazev": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "datum": "2026-12-17T17:52:43.000Z",
       "popis": ""
-    },
-    {
-      "zdroj": "techcrunch",
-      "nazev": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "datum": "2026-12-17T17:42:57.000Z",
-      "popis": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
     },
     {
       "zdroj": "openai",
@@ -345,27 +471,6 @@
       "popis": ""
     },
     {
-      "zdroj": "willison",
-      "nazev": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "datum": "2026-12-16T23:54:15.000Z",
-      "popis": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments ,…"
-    },
-    {
-      "zdroj": "willison",
-      "nazev": "datasette-enrichments 0.7a0",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "datum": "2026-12-16T22:37:40.000Z",
-      "popis": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update…"
-    },
-    {
-      "zdroj": "willison",
-      "nazev": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "datum": "2026-12-16T22:17:40.000Z",
-      "popis": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
-    },
-    {
       "zdroj": "deepmind",
       "nazev": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -378,27 +483,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "datum": "2026-12-16T18:30:00.000Z",
       "popis": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]"
-    },
-    {
-      "zdroj": "verge",
-      "nazev": "Google scraps plan to force schools to allow AI summaries to use search",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "datum": "2026-12-16T18:20:59.000Z",
-      "popis": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]"
-    },
-    {
-      "zdroj": "willison",
-      "nazev": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "datum": "2026-12-16T16:35:00.000Z",
-      "popis": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year…"
-    },
-    {
-      "zdroj": "verge",
-      "nazev": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "datum": "2026-12-16T16:33:19.000Z",
-      "popis": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]"
     },
     {
       "zdroj": "deepmind",
@@ -415,25 +499,11 @@
       "popis": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
     },
     {
-      "zdroj": "verge",
-      "nazev": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "datum": "2026-12-16T15:45:27.000Z",
-      "popis": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]"
-    },
-    {
       "zdroj": "huggingface",
       "nazev": "Hugging Face Memo Series",
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "datum": "2026-12-16T12:20:44.000Z",
       "popis": ""
-    },
-    {
-      "zdroj": "willison",
-      "nazev": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "datum": "2026-12-16T05:30:37.000Z",
-      "popis": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission…"
     },
     {
       "zdroj": "anthropic",
@@ -469,13 +539,6 @@
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "datum": "2026-12-15T18:01:30.000Z",
       "popis": ""
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "datum": "2026-12-15T18:00:00.000Z",
-      "popis": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
     },
     {
       "zdroj": "openai",
@@ -532,229 +595,136 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "datum": "2026-12-15T14:00:00.000Z",
       "popis": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows."
-    },
-    {
-      "zdroj": "deepmind",
-      "nazev": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "datum": "2026-12-15T09:55:26.000Z",
-      "popis": ""
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "datum": "2026-12-15T08:00:00.000Z",
-      "popis": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "datum": "2026-12-15T06:00:00.000Z",
-      "popis": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
-    },
-    {
-      "zdroj": "anthropic",
-      "nazev": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "datum": "2026-12-15T00:00:00.000Z",
-      "popis": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
-    },
-    {
-      "zdroj": "anthropic",
-      "nazev": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "datum": "2026-12-15T00:00:00.000Z",
-      "popis": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
-    },
-    {
-      "zdroj": "huggingface",
-      "nazev": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "datum": "2026-12-15T00:00:00.000Z",
-      "popis": ""
-    },
-    {
-      "zdroj": "huggingface",
-      "nazev": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "datum": "2026-12-15T00:00:00.000Z",
-      "popis": ""
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "datum": "2026-12-14T20:00:00.000Z",
-      "popis": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "datum": "2026-12-14T18:00:00.000Z",
-      "popis": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "datum": "2026-12-14T18:00:00.000Z",
-      "popis": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-    },
-    {
-      "zdroj": "openai",
-      "nazev": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "datum": "2026-12-14T12:00:00.000Z",
-      "popis": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
     }
   ],
   "hn": [
     {
-      "nazev": "I don't want your Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "diskuse": "https://news.ycombinator.com/item?id=50927814",
-      "body": 1842,
-      "komentare": 813,
-      "datum": "2026-12-16T23:28:40Z"
+      "nazev": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "diskuse": "https://news.ycombinator.com/item?id=50953587",
+      "body": 705,
+      "komentare": 576,
+      "datum": "2026-12-18T16:33:12Z"
     },
     {
-      "nazev": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "diskuse": "https://news.ycombinator.com/item?id=50940325",
-      "body": 1402,
-      "komentare": 349,
-      "datum": "2026-12-17T18:33:57Z"
+      "nazev": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "diskuse": "https://news.ycombinator.com/item?id=50953345",
+      "body": 674,
+      "komentare": 386,
+      "datum": "2026-12-18T16:15:01Z"
     },
     {
-      "nazev": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "diskuse": "https://news.ycombinator.com/item?id=50938868",
-      "body": 601,
-      "komentare": 354,
-      "datum": "2026-12-17T17:05:34Z"
+      "nazev": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "diskuse": "https://news.ycombinator.com/item?id=50960304",
+      "body": 528,
+      "komentare": 555,
+      "datum": "2026-12-19T01:45:19Z"
     },
     {
-      "nazev": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "diskuse": "https://news.ycombinator.com/item?id=50938539",
-      "body": 439,
-      "komentare": 191,
-      "datum": "2026-12-17T16:45:43Z"
+      "nazev": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "diskuse": "https://news.ycombinator.com/item?id=50948647",
+      "body": 527,
+      "komentare": 187,
+      "datum": "2026-12-18T08:44:07Z"
     },
     {
-      "nazev": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "diskuse": "https://news.ycombinator.com/item?id=50930674",
-      "body": 323,
-      "komentare": 347,
-      "datum": "2026-12-17T04:20:49Z"
+      "nazev": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "diskuse": "https://news.ycombinator.com/item?id=50958822",
+      "body": 477,
+      "komentare": 114,
+      "datum": "2026-12-18T23:17:24Z"
     },
     {
-      "nazev": "Mistral 5 Flash and Nano",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "diskuse": "https://news.ycombinator.com/item?id=50937919",
+      "nazev": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "diskuse": "https://news.ycombinator.com/item?id=50953208",
+      "body": 441,
+      "komentare": 201,
+      "datum": "2026-12-18T16:04:39Z"
+    },
+    {
+      "nazev": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "diskuse": "https://news.ycombinator.com/item?id=50956530",
       "body": 308,
-      "komentare": 9,
-      "datum": "2026-12-17T16:05:10Z"
-    },
-    {
-      "nazev": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "diskuse": "https://news.ycombinator.com/item?id=50935626",
-      "body": 138,
-      "komentare": 368,
-      "datum": "2026-12-17T13:40:46Z"
-    },
-    {
-      "nazev": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "diskuse": "https://news.ycombinator.com/item?id=50943084",
-      "body": 134,
-      "komentare": 188,
-      "datum": "2026-12-17T21:33:07Z"
-    },
-    {
-      "nazev": "New Mistral Model",
-      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-      "diskuse": "https://news.ycombinator.com/item?id=50937281",
-      "body": 134,
-      "komentare": 26,
-      "datum": "2026-12-17T15:30:01Z"
+      "komentare": 94,
+      "datum": "2026-12-18T19:57:18Z"
     },
     {
       "nazev": "Open-source ~30 MB Go alternative to OpenAI Skydive",
       "url": "https://github.com/web-casa/divemakeup",
       "diskuse": "https://news.ycombinator.com/item?id=50947359",
-      "body": 121,
-      "komentare": 64,
+      "body": 289,
+      "komentare": 122,
       "datum": "2026-12-18T05:30:04Z"
     },
     {
-      "nazev": "Mistral 5 Flash",
-      "url": "https://docs.mistral.ai/models/mistral-5-flash",
-      "diskuse": "https://news.ycombinator.com/item?id=50939643",
-      "body": 83,
-      "komentare": 10,
-      "datum": "2026-12-17T17:56:25Z"
+      "nazev": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "diskuse": "https://news.ycombinator.com/item?id=50954030",
+      "body": 175,
+      "komentare": 237,
+      "datum": "2026-12-18T16:59:32Z"
     },
     {
-      "nazev": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "diskuse": "https://news.ycombinator.com/item?id=50943885",
-      "body": 67,
-      "komentare": 12,
-      "datum": "2026-12-17T22:30:17Z"
+      "nazev": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "diskuse": "https://news.ycombinator.com/item?id=50956920",
+      "body": 150,
+      "komentare": 233,
+      "datum": "2026-12-18T20:30:37Z"
     },
     {
-      "nazev": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "diskuse": "https://news.ycombinator.com/item?id=50948647",
-      "body": 59,
-      "komentare": 22,
-      "datum": "2026-12-18T08:44:07Z"
+      "nazev": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "diskuse": "https://news.ycombinator.com/item?id=50955160",
+      "body": 115,
+      "komentare": 62,
+      "datum": "2026-12-18T18:16:57Z"
     },
     {
-      "nazev": "The Shrinking Half-Life of an Inference Advantage",
-      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-      "diskuse": "https://news.ycombinator.com/item?id=50938821",
-      "body": 58,
-      "komentare": 7,
-      "datum": "2026-12-17T17:02:18Z"
+      "nazev": "Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "diskuse": "https://news.ycombinator.com/item?id=50953462",
+      "body": 89,
+      "komentare": 21,
+      "datum": "2026-12-18T16:24:46Z"
+    },
+    {
+      "nazev": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "diskuse": "https://news.ycombinator.com/item?id=50949205",
+      "body": 71,
+      "komentare": 41,
+      "datum": "2026-12-18T09:50:47Z"
     },
     {
       "nazev": "What Should Students of Machine Learning Still Learn?",
       "url": "https://arxiv.org/abs/2612.28743",
       "diskuse": "https://news.ycombinator.com/item?id=50948271",
-      "body": 47,
-      "komentare": 43,
+      "body": 61,
+      "komentare": 62,
       "datum": "2026-12-18T07:55:04Z"
     },
     {
-      "nazev": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "diskuse": "https://news.ycombinator.com/item?id=50929977",
-      "body": 42,
-      "komentare": 18,
-      "datum": "2026-12-17T02:59:38Z"
+      "nazev": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+      "diskuse": "https://news.ycombinator.com/item?id=50949692",
+      "body": 47,
+      "komentare": 42,
+      "datum": "2026-12-18T10:52:02Z"
     },
     {
-      "nazev": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
-      "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
-      "diskuse": "https://news.ycombinator.com/item?id=50934735",
-      "body": 41,
-      "komentare": 6,
-      "datum": "2026-12-17T12:24:57Z"
-    },
-    {
-      "nazev": "Claude started blocking family history DNA research",
-      "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
-      "diskuse": "https://news.ycombinator.com/item?id=50935789",
-      "body": 32,
+      "nazev": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+      "url": "https://arxiv.org/abs/2611.29513",
+      "diskuse": "https://news.ycombinator.com/item?id=50946711",
+      "body": 31,
       "komentare": 2,
-      "datum": "2026-12-17T13:55:55Z"
+      "datum": "2026-12-18T03:46:18Z"
     }
   ],
   "modely": [
@@ -763,132 +733,132 @@
       "autor": "deepseek-ai",
       "nazev": "DeepSeek-V4.1-Flash-1214",
       "uloha": "image-text-to-text",
-      "lajky": 3720,
-      "stazeni": 66827,
-      "trend": 3063,
+      "lajky": 3916,
+      "stazeni": 90338,
+      "trend": 3198,
       "vytvoreno": "2026-12-12T15:40:56.000Z",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "autor": "mistralai",
+      "nazev": "NemoChonk-Nano-95B-A7B-Preview",
+      "uloha": "image-text-to-text",
+      "lajky": 1561,
+      "stazeni": 6081,
+      "trend": 1429,
+      "vytvoreno": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
       "autor": "Qwen",
       "nazev": "Qwen4-35B-A3B",
       "uloha": "image-text-to-text",
-      "lajky": 10528,
-      "stazeni": 378565,
-      "trend": 1391,
+      "lajky": 10639,
+      "stazeni": 403520,
+      "trend": 1207,
       "vytvoreno": "2026-12-03T02:45:46.000Z",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-    },
-    {
-      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "autor": "mistralai",
-      "nazev": "NemoChonk-Nano-95B-A7B-Preview",
-      "uloha": null,
-      "lajky": 1156,
-      "stazeni": 0,
-      "trend": 1080,
-      "vytvoreno": "2026-12-16T13:29:19.000Z",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
       "autor": "ACE-Music",
       "nazev": "ACE-Music-V1-Flash",
       "uloha": "text-to-audio",
-      "lajky": 1117,
-      "stazeni": 9008,
-      "trend": 828,
+      "lajky": 1170,
+      "stazeni": 9944,
+      "trend": 632,
       "vytvoreno": "2026-12-11T04:24:00.000Z",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "autor": "ISTA-DASLab",
-      "nazev": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "uloha": "image-text-to-text",
-      "lajky": 2483,
-      "stazeni": 5480647,
-      "trend": 651,
-      "vytvoreno": "2026-12-05T18:27:15.000Z",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
-    },
-    {
-      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "autor": "AtomicChat",
-      "nazev": "Qwen4-35B-A3B-Uncensored-GGUF",
-      "uloha": "image-text-to-text",
-      "lajky": 4265,
-      "stazeni": 13846172,
-      "trend": 639.8,
-      "vytvoreno": "2026-12-04T06:23:33.000Z",
-      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "autor": "unsloth",
       "nazev": "Qwen4-35B-A3B-GGUF",
       "uloha": "image-text-to-text",
-      "lajky": 4300,
-      "stazeni": 34959868,
-      "trend": 590,
+      "lajky": 4352,
+      "stazeni": 36286946,
+      "trend": 521,
       "vytvoreno": "2026-12-03T04:11:31.000Z",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
-      "id": "ukisai/Swift-Qwen4-35B-A3B",
-      "autor": "ukisai",
-      "nazev": "Swift-Qwen4-35B-A3B",
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "autor": "AtomicChat",
+      "nazev": "Qwen4-35B-A3B-Uncensored-GGUF",
       "uloha": "image-text-to-text",
-      "lajky": 703,
-      "stazeni": 5602,
-      "trend": 487,
-      "vytvoreno": "2026-12-07T18:55:29.000Z",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
+      "lajky": 4303,
+      "stazeni": 14535156,
+      "trend": 518,
+      "vytvoreno": "2026-12-04T06:23:33.000Z",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
       "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "autor": "mistralai",
       "nazev": "NemoChonk-Flash-422B-A24B-Preview",
-      "uloha": null,
-      "lajky": 421,
-      "stazeni": 0,
-      "trend": 376,
+      "uloha": "image-text-to-text",
+      "lajky": 588,
+      "stazeni": 1840,
+      "trend": 504,
       "vytvoreno": "2026-12-16T13:27:53.000Z",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
     },
     {
-      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "autor": "ideogram-ai",
-      "nazev": "Ideogram-4.6-dev-Comfy",
-      "uloha": "image-to-image",
-      "lajky": 1274,
-      "stazeni": 431816,
-      "trend": 372,
-      "vytvoreno": "2026-12-07T17:02:52.000Z",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
-    },
-    {
-      "id": "ideogram-ai/Ideogram-4.6-dev",
-      "autor": "ideogram-ai",
-      "nazev": "Ideogram-4.6-dev",
-      "uloha": "image-to-image",
-      "lajky": 1366,
-      "stazeni": 9515,
-      "trend": 351,
-      "vytvoreno": "2026-12-01T19:10:20.000Z",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
-    },
-    {
-      "id": "thinkingmachines/Inkling-2-Mini-Base",
-      "autor": "thinkingmachines",
-      "nazev": "Inkling-2-Mini-Base",
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "autor": "meta-models",
+      "nazev": "Muse-Glimmer-1.5-30B",
       "uloha": "image-text-to-text",
-      "lajky": 550,
-      "stazeni": 8236,
-      "trend": 351,
-      "vytvoreno": "2026-12-09T21:59:57.000Z",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+      "lajky": 494,
+      "stazeni": 3,
+      "trend": 473,
+      "vytvoreno": "2026-12-10T21:32:05.000Z",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "autor": "ISTA-DASLab",
+      "nazev": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "uloha": "image-text-to-text",
+      "lajky": 2495,
+      "stazeni": 5775642,
+      "trend": 471,
+      "vytvoreno": "2026-12-05T18:27:15.000Z",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
+      "id": "LoyalAI/loyal-6gb",
+      "autor": "LoyalAI",
+      "nazev": "loyal-6gb",
+      "uloha": "text-generation",
+      "lajky": 518,
+      "stazeni": 147378,
+      "trend": 394,
+      "vytvoreno": "2026-12-16T02:51:33.000Z",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb"
+    },
+    {
+      "id": "apple/FLiTo",
+      "autor": "apple",
+      "nazev": "FLiTo",
+      "uloha": "image-to-3d",
+      "lajky": 471,
+      "stazeni": 0,
+      "trend": 384,
+      "vytvoreno": "2026-12-14T20:22:01.000Z",
+      "url": "https://huggingface.co/apple/FLiTo"
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "autor": "Lightricks",
+      "nazev": "LTX-2.5",
+      "uloha": "image-to-video",
+      "lajky": 16258,
+      "stazeni": 3367235,
+      "trend": 352,
+      "vytvoreno": "2026-07-23T07:55:24.000Z",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
     }
   ],
   "vyzkum": [
@@ -896,81 +866,81 @@
       "nazev": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "url": "https://huggingface.co/papers/2612.23279",
       "arxiv": "https://arxiv.org/abs/2612.23279",
-      "hlasy": 153,
+      "hlasy": 342,
       "datum": "2026-12-14T00:00:00.000Z",
       "souhrn": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a…"
     },
     {
-      "nazev": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-      "url": "https://huggingface.co/papers/2612.29238",
-      "arxiv": "https://arxiv.org/abs/2612.29238",
-      "hlasy": 50,
-      "datum": "2026-12-17T17:43:42.000Z",
-      "souhrn": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core…"
-    },
-    {
-      "nazev": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "url": "https://huggingface.co/papers/2612.27404",
-      "arxiv": "https://arxiv.org/abs/2612.27404",
-      "hlasy": 44,
-      "datum": "2026-12-16T19:04:53.000Z",
-      "souhrn": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We…"
-    },
-    {
-      "nazev": "PEAR-Go: Learning to Use Robots Efficiently",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "arxiv": "https://arxiv.org/abs/2612.29072",
-      "hlasy": 37,
-      "datum": "2026-12-17T16:26:37.000Z",
-      "souhrn": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA…"
+      "nazev": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "arxiv": "https://arxiv.org/abs/2612.28817",
+      "hlasy": 75,
+      "datum": "2026-12-17T14:40:56.000Z",
+      "souhrn": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the…"
     },
     {
       "nazev": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
       "url": "https://huggingface.co/papers/2612.29160",
       "arxiv": "https://arxiv.org/abs/2612.29160",
-      "hlasy": 32,
+      "hlasy": 63,
       "datum": "2026-12-17T17:08:15.000Z",
       "souhrn": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization…"
+    },
+    {
+      "nazev": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "arxiv": "https://arxiv.org/abs/2612.29238",
+      "hlasy": 56,
+      "datum": "2026-12-17T17:43:42.000Z",
+      "souhrn": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core…"
     },
     {
       "nazev": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
       "url": "https://huggingface.co/papers/2612.29132",
       "arxiv": "https://arxiv.org/abs/2612.29132",
-      "hlasy": 31,
+      "hlasy": 48,
       "datum": "2026-12-17T16:56:37.000Z",
       "souhrn": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for…"
-    },
-    {
-      "nazev": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-      "url": "https://huggingface.co/papers/2612.29005",
-      "arxiv": "https://arxiv.org/abs/2612.29005",
-      "hlasy": 21,
-      "datum": "2026-12-17T15:58:28.000Z",
-      "souhrn": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for…"
-    },
-    {
-      "nazev": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "url": "https://huggingface.co/papers/2612.28590",
-      "arxiv": "https://arxiv.org/abs/2612.28590",
-      "hlasy": 18,
-      "datum": "2026-12-17T13:00:36.000Z",
-      "souhrn": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a…"
     },
     {
       "nazev": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
       "url": "https://huggingface.co/papers/2612.29408",
       "arxiv": "https://arxiv.org/abs/2612.29408",
-      "hlasy": 16,
+      "hlasy": 43,
       "datum": "2026-12-17T18:54:49.000Z",
       "souhrn": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We…"
     },
     {
-      "nazev": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-      "url": "https://huggingface.co/papers/2612.22854",
-      "arxiv": "https://arxiv.org/abs/2612.22854",
-      "hlasy": 16,
-      "datum": "2026-12-14T00:00:00.000Z",
-      "souhrn": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines…"
+      "nazev": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "arxiv": "https://arxiv.org/abs/2612.25628",
+      "hlasy": 41,
+      "datum": "2026-12-15T00:00:00.000Z",
+      "souhrn": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on…"
+    },
+    {
+      "nazev": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "arxiv": "https://arxiv.org/abs/2612.29005",
+      "hlasy": 41,
+      "datum": "2026-12-17T15:58:28.000Z",
+      "souhrn": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for…"
+    },
+    {
+      "nazev": "PEAR-Go: Learning to Use Robots Efficiently",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "arxiv": "https://arxiv.org/abs/2612.29072",
+      "hlasy": 41,
+      "datum": "2026-12-17T16:26:37.000Z",
+      "souhrn": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA…"
+    },
+    {
+      "nazev": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "url": "https://huggingface.co/papers/2612.28590",
+      "arxiv": "https://arxiv.org/abs/2612.28590",
+      "hlasy": 22,
+      "datum": "2026-12-17T13:00:36.000Z",
+      "souhrn": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a…"
     }
   ]
 }
